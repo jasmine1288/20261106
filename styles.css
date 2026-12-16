@@ -3,3 +3,42 @@
 @media(max-width:1100px){.content{padding:32px 25px}.planner-grid{grid-template-columns:minmax(0,1fr) 225px}.calendar-card{padding-left:12px;padding-right:12px}.calendar-day{min-height:62px}.calendar-legend{gap:7px}.topbar{padding:0 25px}}
 @media(max-width:850px){.sidebar{transform:translateX(-100%);transition:transform .2s;box-shadow:10px 0 30px #26333b12}.sidebar.open{transform:translateX(0)}.main-area{margin-left:0}.mobile-menu{display:block}.topbar{height:60px;padding:0 20px}.content{padding:28px 20px}.planner-grid{grid-template-columns:1fr}.day-panel{min-height:260px}.day-panel-bottom{margin-top:15px}.calendar-day{min-height:76px}.day-events{grid-template-columns:repeat(2,minmax(0,1fr))}.day-event-card{min-height:44px}}
 @media(max-width:560px){body{min-width:360px}.topbar{gap:10px;padding:0 13px}.breadcrumbs{font-size:10px}.search-box{width:34px;border:0;background:transparent;padding:0;justify-content:center}.search-box input{display:none}.search-box kbd{display:none}.search-box>span{font-size:22px}.top-actions{gap:10px}.notification-button{display:none}.content{padding:25px 13px}.welcome-row{align-items:flex-start;gap:10px}.welcome-row h1{font-size:21px}.page-subtitle{font-size:10px}.welcome-row>.primary-button{padding:0 9px;font-size:9px;white-space:nowrap;margin-top:22px}.primary-button kbd{display:none}.stats-grid{gap:7px;margin-bottom:26px}.stat-card{padding:11px 9px;min-height:101px}.stat-top{font-size:9px}.stat-value strong{font-size:22px}.stat-foot{font-size:8px}.section-heading h2{font-size:15px}.calendar-card{padding:11px 8px 0}.calendar-toolbar{align-items:flex-start;flex-direction:column;gap:10px}.calendar-legend{align-self:flex-end;margin-top:-29px}.month-control{gap:5px}.calendar-day{min-height:58px;padding:5px 2px}.day-number{width:19px;height:19px;font-size:8px}.day-event{font-size:7px;padding:2px}.calendar-footer{font-size:8px}.calendar-footer button{font-size:8px}.day-events{grid-template-columns:1fr}.list-card{padding:13px 10px}.list-toolbar{align-items:flex-start;gap:10px;flex-direction:column}.list-filters select{padding:7px 5px}.list-event{grid-template-columns:44px 2px minmax(0,1fr) auto;gap:7px;padding:9px 2px}.status-pill{display:none}.page-footer{font-size:8px}.event-modal{padding:20px}.form-row{gap:8px}}
+
+/* Soft candy colors and tiny translucent doodles */
+:root{--green:#729b86;--green-dark:#5e856f;--green-pale:#eff8f3;--blue:#8c9de0;--shadow:0 10px 28px rgba(119,101,143,.075)}
+body{background:linear-gradient(135deg,#fff9f7 0%,#fbf9ff 48%,#f4fbff 100%)}
+.sidebar{background:rgba(255,255,255,.88);border-right-color:#f3eaf0}
+.brand-mark{background:#fff0e8;color:#e89c72}.brand-dot{color:#b38ce1}
+.workspace-avatar,.profile-avatar,.top-avatar{background:#fff0f4;color:#cc7897}
+.workspace-switch{border-color:#f5e7ed;background:#fffdfd}
+.nav-item.active{background:#fcecf2;color:#b86688}
+.nav-item,.category-link,.tiny-plus{transition:background .18s,color .18s}
+.nav-item:hover,.category-link:hover{background:#f8f3ff;color:#9171be}
+.category-dot.work,.legend-dot.work{background:#8b9fea}.category-dot.personal,.legend-dot.personal{background:#71c5a2}.category-dot.study,.legend-dot.study{background:#f0b45e}.category-dot.health,.legend-dot.health{background:#ea8eaa}.category-dot.other,.legend-dot.other{background:#aa8bd5}
+.upgrade-card{position:relative;overflow:hidden;background:linear-gradient(145deg,#fff0f3,#f5f1ff 62%,#effaf5);border-color:#f1e4f2}
+.upgrade-icon{color:#bc8be0}.upgrade-card button{background:rgba(255,255,255,.8);color:#8463a6}
+.main-area{position:relative;background:radial-gradient(ellipse at 95% 3%,rgba(255,219,226,.25),transparent 31%),radial-gradient(ellipse at 5% 55%,rgba(212,233,255,.28),transparent 35%)}
+.topbar{background:rgba(255,255,255,.72);border-bottom-color:#f3eaf0;backdrop-filter:blur(12px)}
+.content{position:relative}
+.welcome-row{position:relative;overflow:hidden;isolation:isolate;min-height:130px;padding:22px 24px;margin:0 -10px 25px;border:1px solid rgba(244,220,231,.8);border-radius:20px;background:linear-gradient(112deg,rgba(255,239,233,.9),rgba(255,241,247,.92) 47%,rgba(244,239,255,.9));box-shadow:0 12px 30px rgba(190,139,168,.08)}
+.welcome-row h1 span{color:#c77d9c}.eyebrow{color:#b886a1}.page-subtitle{color:#988b9a}
+.welcome-doodle{position:absolute;z-index:-1;width:158px;height:auto;right:158px;top:7px;opacity:.64;pointer-events:none}
+.primary-button{background:linear-gradient(120deg,#eb9db5,#b79be5);border-radius:11px;box-shadow:0 7px 17px rgba(187,135,184,.2)}
+.primary-button:hover{background:linear-gradient(120deg,#e68ba9,#a988dc)}
+.stat-card,.calendar-card,.day-panel,.list-card{border-color:#f0e9f0;border-radius:16px;box-shadow:var(--shadow)}
+.stat-card{background:linear-gradient(150deg,#fff 72%,#fff8fa)}.stat-card:nth-child(2){background:linear-gradient(150deg,#fff 72%,#f1fbf7)}.stat-card:nth-child(3){background:linear-gradient(150deg,#fff 72%,#f7f3ff)}
+.stat-icon.blue{color:#758bd5;background:#eef0ff}.stat-icon.mint{color:#58a982;background:#e8f8ef}.stat-icon.lilac{color:#a27cca;background:#f3eefe}
+.view-toggle{background:#f7eff7;border-radius:10px}.view-option.active{color:#a05f87;border-radius:8px}
+.calendar-card{position:relative;overflow:hidden;background:rgba(255,255,255,.91)}
+.calendar-doodle{position:absolute;width:64px;right:17px;bottom:39px;opacity:.42;pointer-events:none}
+.calendar-day{border-color:#f5eef3}.calendar-day:hover{background:#fff8fb}.calendar-day.selected{background:#fff2f6}.calendar-day.today .day-number{background:#e991ad;box-shadow:0 3px 8px #e991ad55}
+.day-event{border-radius:7px;color:#9a5974;background:#fff0f4}.day-event.work{color:#687dbc;background:#eff0ff}.day-event.study{color:#a77735;background:#fff5df}.day-event.health{color:#b5617e;background:#ffedf3}.day-event.other{color:#8769b2;background:#f4efff}
+.day-panel{position:relative;overflow:hidden;background:linear-gradient(160deg,#fff,#fffbfd)}
+.day-summary{background:linear-gradient(110deg,#fff0f4,#f5f0ff);border-radius:12px}.summary-orb{background:#ffe0eb;color:#d37f9f}
+.round-add{border-color:#f3dce7;background:#fff4f7;color:#d07697;border-radius:9px}
+.event-line,.day-event-card.personal .event-line{background:#71c5a2}.day-event-card.work .event-line,.list-event.work .list-event-bar{background:#8b9fea}.day-event-card.study .event-line,.list-event.study .list-event-bar{background:#f0b45e}.day-event-card.health .event-line,.list-event.health .list-event-bar{background:#ea8eaa}.day-event-card.other .event-line,.list-event.other .list-event-bar{background:#aa8bd5}
+.calendar-footer button,.day-panel-bottom button{color:#a46e9a}.page-footer{color:#aa94a3}.footer-sun{color:#eda9c1}
+.event-modal{border:1px solid #f1e5ef;border-radius:20px;box-shadow:0 24px 80px rgba(113,79,116,.2)}.modal-kicker{color:#bb7e9e}.field-label input:focus,.field-label textarea:focus,.field-label select:focus{border-color:#d99bb7;box-shadow:0 0 0 3px #d99bb71e}
+.ai-sparkle,.message-avatar{background:#fff0f4;color:#d47f9f}.ai-note{background:#f8f4ff}.suggestion-chips button{border-color:#f0dfed;color:#a271a2}.ai-input-row button{background:linear-gradient(120deg,#eb9db5,#b79be5)}
+@media(max-width:850px){.welcome-doodle{right:80px;width:125px;opacity:.42}}
+@media(max-width:560px){.welcome-row{margin-left:0;margin-right:0;padding:18px 15px;min-height:118px;border-radius:16px}.welcome-doodle{right:8px;top:2px;width:91px;opacity:.32}.welcome-row>.primary-button{position:relative;z-index:1}.calendar-doodle{right:10px;width:44px;opacity:.28}}
